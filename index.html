@@ -6,6 +6,7 @@
     
     <title>Jay Patil | Web Developer</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="https://via.placeholder.com/32" type="image/png">
 </head>
 <body>
     <!-- ================HEADER & navigation =================-->
@@ -15,17 +16,18 @@
 
             <!-- NAVIGATION MENU -->
              <ul class="nav_list">
-                <li class="nav_item"><a href="#" class="nav_link">Home</a></li>
-                <li class="nav_item"><a href="#" class="nav_link">About</a></li>
-                <li class="nav_item"><a href="#" class="nav_link">Projects</a></li>
-                <li class="nav_item"><a href="#" class="nav_link">Contacts</a></li>
+                <li class="nav_item"><a href="#home" class="nav_link">Home</a></li>
+                <li class="nav_item"><a href="#about" class="nav_link">About</a></li>
+                <li class="nav_item"><a href="#skills" class="nav_link">Skills</a></li>
+                <li class="nav_item"><a href="#projects" class="nav_link">Projects</a></li>
+                <li class="nav_item"><a href="#contact" class="nav_link">Contact</a></li>
              </ul>
         </nav>
     </header>
     <!-- ================ MAIN CONTENT =================-->
     <main class="main">
         <!-- HERO SECTION -->
-        <section class="home" id = "home">
+        <section class="home section" id = "home">
             <div class="home_container">
                 <h1 class="home_title">Hi, I'm Jay Patil</h1>
                 <h3 class="home_subtitle">Web Developer</h3>
@@ -34,11 +36,11 @@
             </div>
         </section>
         <!-- ABOUT SECTION -->
-        <section class="about" id = "about">
+        <section class="about section" id = "about">
             <h2 class="section_title">About Me</h2>
             <div class="about_container">
                 <div class="about_img">
-                    <!-- Placeholder for profile image -->
+                    <img src="https://via.placeholder.com/300" alt="Jay Patil">
                 </div>
                 <div>
                     <p class="about_text">
@@ -48,44 +50,46 @@
                 </div>
             </div>
         </section>
+        <!-- SKILLS SECTION -->
+        <section class="skills section" id="skills">
+            <h2 class="section_title">My Skills</h2>
+            <div class="skills_container">
+                <div class="skills_card">
+                    <h3 class="skills_title">Frontend</h3>
+                    <ul class="skills_list">
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                        <li>React</li>
+                    </ul>
+                </div>
+                <div class="skills_card">
+                    <h3 class="skills_title">Backend</h3>
+                    <ul class="skills_list">
+                        <li>Node.js</li>
+                        <li>Express</li>
+                        <li>MongoDB</li>
+                        <li>Python</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
         <!-- PROJECTS SECTION -->
-        <section class="projects" id = "projects">
+        <section class="projects section" id = "projects">
             <h2 class="section_title">My Projects</h2>
             <div class="projects_container">
                 <!-- Project items will go here -->
-                <!-- Project 1 -->
-                <div class="project_card">
-                    <h3 class="project_title">Project 1</h3>
-                    <p class="project_description">Description of Project 1</p>
-                    <a href="#" class="project_link">View Project</a>
-                    <a href="#" class="project_link">Source Code</a>
-                </div>
-                <!-- Project 2 -->
-                <div class="project_card">
-                    <h3 class="project_title">Project 2</h3>
-                    <p class="project_description">Description of Project 2</p>
-                    <a href="#" class="project_link">View Project</a>
-                    <a href="#" class="project_link">Source Code</a>
-                </div>
-                <!-- Project 3 -->
-                <div class="project_card">
-                    <h3 class="project_title">Project 3</h3>
-                    <p class="project_description">Description of Project 3</p>
-                    <a href="#" class="project_link">View Project</a>
-                    <a href="#" class="project_link">Source Code</a>
-                </div>
-                <!-- Add more projects as needed -->
             </div>
         </section>
         <!-- CONTACT SECTION -->
         <!-- A form for visitors to get in touch with you. -->
-        <section class="contact" id = "contact">
+        <section class="contact section" id = "contact">
             <h2 class="section_title">Get in Touch</h2>
             <div class="contact_container">
-                <form action="#" class="contact_form">
-                    <input type="text" placeholder="Your Name" class="contact_input" required>
-                    <input type="email" placeholder="Your Email" class="contact_input" required>
-                    <textarea placeholder="Your Message" class="contact_input"></textarea>
+                <form action="#" class="contact_form" id="contact-form">
+                    <input type="text" placeholder="Your Name" class="contact_input" id="name" required>
+                    <input type="email" placeholder="Your Email" class="contact_input" id="email" required>
+                    <textarea placeholder="Your Message" class="contact_input" id="message"></textarea>
                     <input type="submit" value="Send Message" class="button">
                 </form>
             </div>
@@ -95,12 +99,13 @@
     <footer class="footer">
         <p class="footer_title">Jay Patil | Web Developer</p>
         <div class="footer_socials">
-            <a href="#" class="footer_icon">LinkedIn</a>
-            <a href="#" class="footer_icon">GitHub</a>
-            <a href="#" class="footer_icon">Twitter</a>
-            <a href="#" class="footer_icon">Instagram</a>
+            <a href="https://www.linkedin.com/" class="footer_icon">LinkedIn</a>
+            <a href="https://github.com/" class="footer_icon">GitHub</a>
+            <a href="https://twitter.com/" class="footer_icon">Twitter</a>
+            <a href="https://www.instagram.com/" class="footer_icon">Instagram</a>
         </div>
         <p class="footer_copy">&copy; 2025 Jay Patil. All rights reserved.</p>
     </footer>
+    <script src="script.js"></script>
 </body>
 </html>

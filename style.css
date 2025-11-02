@@ -187,6 +187,13 @@ home_title{
     border-radius: .75rem;
     justify-self: center;
     align-self: center;
+    overflow: hidden;
+}
+
+.about_img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .about_text {
@@ -244,6 +251,14 @@ home_title{
     border: 1px solid var(--first-color);
     box-shadow: 0 .5rem 1rem rgba(102, 252, 241, .3);
     transform: translateY(-.25rem);
+}
+
+.project_img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: .75rem;
+    margin-bottom: 1rem;
 }
 
 .project_title {
@@ -390,4 +405,62 @@ textarea.contact_form-input {
     color: var(--text-color-light);
 }
 
+/* =============== Skills section styles =============== */
+.skills_container {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    max-width: 1024px;
+    margin-left: 1.5rem;
+    margin-right: 1.5rem;
+}
+
+@media screen and (min-width: 1024px) {
+    .skills_container {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+.skills_card {
+    background-color: var(--container-color);
+    padding: 1.5rem;
+    border-radius: .75rem;
+    border: 1px solid transparent;
+    transition: 0.3s;
+}
+
+.skills_card:hover {
+    border: 1px solid var(--first-color);
+    box-shadow: 0 .5rem 1rem rgba(102, 252, 241, .3);
+    transform: translateY(-.25rem);
+}
+
+.skills_title {
+    font-size: var(--h3-font-size);
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.skills_list {
+    display: grid;
+    gap: .5rem;
+    text-align: center;
+}
+
+/* =============== Animations =============== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(2rem);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 1s ease-in-out;
+}
 

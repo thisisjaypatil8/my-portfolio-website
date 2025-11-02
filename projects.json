@@ -1,0 +1,23 @@
+[
+    {
+        "title": "Project Alpha",
+        "description": "A web application for managing tasks and projects.",
+        "image": "https://via.placeholder.com/300x200",
+        "viewLink": "#",
+        "sourceLink": "#"
+    },
+    {
+        "title": "Project Beta",
+        "description": "An e-commerce website for selling handmade goods.",
+        "image": "https://via.placeholder.com/300x200",
+        "viewLink": "#",
+        "sourceLink": "#"
+    },
+    {
+        "title": "Project Gamma",
+        "description": "A personal blog and portfolio website.",
+        "image": "https://via.placeholder.com/300x200",
+        "viewLink": "#",
+        "sourceLink": "#"
+    }
+]
